@@ -156,7 +156,7 @@ def end_game(state):
     else: ending_text.config(text="Youll get them next time")
     
     # Update result statistics
-    stats_score_label.config(text=f"{current_score}")
+    stats_score_label.config(text=f"Score: {current_score}")
     stats_diff_label.config(text=f"Difficulty: {current_diff.capitalize()}")
     stats_question_label.config(text=f"Question: {question_count}/10")
 
@@ -306,4 +306,5 @@ back_button = Button(result_frame,font=("fixedsys", 20, "normal"),
 back_button.grid(row=1, column=0, padx=10, pady=10)
 
 # Start the application
+
 root.mainloop()
